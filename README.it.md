@@ -34,7 +34,7 @@ Se un plugin di sicurezza ha rinominato la pagina di login, `uri` di solito è `
 
 ## Installazione
 
-Copia [`3load-login-log.php`](3load-login-log.php) in `wp-content/mu-plugins/` (crea la cartella se manca). WordPress lo carica da solo, senza nulla da attivare. Per toglierlo basta cancellare il file.
+Scarica `3load-login-log.php` dall'[ultima release](https://github.com/domtric80/3LOAD-Login-failed/releases/latest) e copialo in `wp-content/mu-plugins/` (crea la cartella se manca). WordPress lo carica da solo, senza nulla da attivare. Per toglierlo basta cancellare il file.
 
 Poi prova ad accedere con una password sbagliata e cerca la riga:
 

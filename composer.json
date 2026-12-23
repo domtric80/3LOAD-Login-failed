@@ -1,0 +1,15 @@
+{
+    "name": "3load/login-failed",
+    "description": "Logs failed WordPress logins to the web server error log, ready for fail2ban, grok or a SIEM.",
+    "type": "wordpress-muplugin",
+    "license": "GPL-3.0-only",
+    "keywords": ["wordpress", "security", "login", "brute-force", "fail2ban", "mu-plugin"],
+    "homepage": "https://3load.com",
+    "authors": [
+        { "name": "3Load", "homepage": "https://3load.com" },
+        { "name": "Cyberwarriors", "homepage": "https://cyberwarriors.it" }
+    ],
+    "require": {
+        "php": ">=5.2"
+    }
+}

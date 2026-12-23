@@ -34,7 +34,7 @@ If the login page has been renamed by a security plugin, `uri` is usually `/inde
 
 ## Install
 
-Copy [`3load-login-log.php`](3load-login-log.php) to `wp-content/mu-plugins/` (create the folder if it is missing). WordPress loads it automatically, with nothing to activate. To remove it, delete the file.
+Download `3load-login-log.php` from the [latest release](https://github.com/domtric80/3LOAD-Login-failed/releases/latest) and copy it to `wp-content/mu-plugins/` (create the folder if it is missing). WordPress loads it automatically, with nothing to activate. To remove it, delete the file.
 
 Then try to log in with a wrong password and look for the line:
 
